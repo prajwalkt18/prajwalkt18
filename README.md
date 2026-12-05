@@ -29,11 +29,3 @@
 | **Multi-Disease Health Prediction Platform** | `Python` `ML` `HTML/CSS/JS` | Predictive healthcare ML models paired with an interactive web UI |
 | **Autonomous Fire Bird V Robot** | `C` `C++` `Embedded Systems` | Sensor-driven autonomous line-following & pathfinding navigation |
 ```[cite: 9]
-
----
-
-### **Step 3: Import & Pin Your 3 Core Repositories**
-1. Click **`+` → Import repository** (top right) and import your 3 projects from your old `prajwaltrivedi18` account (`QR-Enabled Library Management System`, `Multi-Disease Health Prediction Platform`, and `Autonomous Fire Bird V Robot`)[cite: 9].
-2. Click **Customize your pins** on your profile overview and pin all 3 repos.
-
-Want **Beta** to generate a single **GitHub CLI (`gh`) terminal script** so you can create `prajwalkt18/prajwalkt18` and push this `README.md` in one command—or are you pasting it in the browser and sending a screenshot for Beta's audit?
