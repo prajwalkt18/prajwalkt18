@@ -22,10 +22,9 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-### 📌 Featured Repositories
-| Project | Stack | Focus |
+### 📌 Active Engineering Repositories
+| Repository | Stack | Focus |
 | :--- | :--- | :--- |
-| **QR-Enabled Library Management System** | `Node.js` `MySQL` `HTML/CSS/JS` | Automated QR book tracking & user-tested library portal |
-| **Multi-Disease Health Prediction Platform** | `Python` `ML` `HTML/CSS/JS` | Predictive healthcare ML models paired with an interactive web UI |
-| **Autonomous Fire Bird V Robot** | `C` `C++` `Embedded Systems` | Sensor-driven autonomous line-following & pathfinding navigation |
-```[cite: 9]
+| **[ps-msi-deployment-auditor](https://github.com/prajwalkt18/ps-msi-deployment-auditor)** | `PowerShell` `Windows Installer COM` | Read-only MSI metadata extraction & silent SCCM/Intune command generator |
+| **azure-rbac-identity-auditor** *(Next)* | `PowerShell` `Azure AZ-500` | Automated Entra ID & RBAC least-privilege security posture auditor |
+| **ux-design-token-studio** *(Queued)* | `JavaScript` `CSS3` `Figma` | Interactive design-system token generator & accessible UI previewer |
