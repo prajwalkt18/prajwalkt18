@@ -23,8 +23,7 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ### 📌 Active Engineering Repositories
-| Repository | Stack | Focus |
+| Repository | Stack | Live Demo & Focus |
 | :--- | :--- | :--- |
-| **[ps-msi-deployment-auditor](https://github.com/prajwalkt18/ps-msi-deployment-auditor)** | `PowerShell` `Windows Installer COM` | Read-only MSI metadata extraction & silent SCCM/Intune command generator |
-| **azure-rbac-identity-auditor** *(Next)* | `PowerShell` `Azure AZ-500` | Automated Entra ID & RBAC least-privilege security posture auditor |
-| **ux-design-token-studio** *(Queued)* | `JavaScript` `CSS3` `Figma` | Interactive design-system token generator & accessible UI previewer |
+| **[ux-design-token-studio](https://github.com/prajwalkt18/ux-design-token-studio)** | `JavaScript (ES6+)` `CSS3` `WCAG 2.1` | **[🚀 Launch Live App](https://prajwalkt18.github.io/ux-design-token-studio/)** — Real-time design token & WCAG contrast studio |
+| **azure-rbac-identity-auditor** *(Up Next)* | `PowerShell` `Azure AZ-500` | Automated Entra ID & RBAC least-privilege security posture auditor |
