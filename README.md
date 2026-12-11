@@ -23,7 +23,10 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ### 📌 Active Engineering Repositories
+
 | Repository | Stack | Live Demo & Focus |
 | :--- | :--- | :--- |
-| **[ux-design-token-studio](https://github.com/prajwalkt18/ux-design-token-studio)** | `JavaScript (ES6+)` `CSS3` `WCAG 2.1` | **[🚀 Launch Live App](https://prajwalkt18.github.io/ux-design-token-studio/)** — Real-time design token & WCAG contrast studio |
-| **azure-rbac-identity-auditor** *(Up Next)* | `PowerShell` `Azure AZ-500` | Automated Entra ID & RBAC least-privilege security posture auditor |
+| **[ux-design-token-studio](https://github.com/prajwalkt18/ux-design-token-studio)** | ![JS](https://img.shields.io/badge/JavaScript_ES6+-323330?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square) ![WCAG](https://img.shields.io/badge/WCAG_2.1-0F766E?style=flat-square) | 🚀 **[Launch Live App](https://prajwalkt18.github.io/ux-design-token-studio/)** — Real-time W3C design token & WCAG contrast studio |
+| **[psadt-msi-preflight-validator](https://github.com/prajwalkt18/psadt-msi-preflight-validator)** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) ![PSADT](https://img.shields.io/badge/PSADT_/_SCCM-1E293B?style=flat-square) | ⚙️ **Enterprise Packaging Gate** — Pre-flight checks & dual-hive HKLM Uninstall detection validator |
+| **[wcag-contrast-ci-gate](https://github.com/prajwalkt18/wcag-contrast-ci-gate)** | ![Design Systems](https://img.shields.io/badge/Design_Systems-0284C7?style=flat-square) ![CI/CD](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square) | 🚀 **[Launch Live App](https://prajwalkt18.github.io/wcag-contrast-ci-gate/)** — N×N token contrast matrix, hex remediation & CI YAML gate |
+| **[azure-rbac-identity-auditor](https://github.com/prajwalkt18/azure-rbac-identity-auditor)** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) ![Azure](https://img.shields.io/badge/Azure_AZ--500-0078D4?style=flat-square) | 🛡️ **Zero-Trust Posture Auditor** — Entra ID RBAC, PIM & orphaned identity compliance scanner |
